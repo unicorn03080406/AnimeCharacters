@@ -28,6 +28,8 @@ dotnet build -c Release
 
 The solution can be opened in Visual Studio 2022 or VS Code with the C# extension.
 
+Note that merging to `main` will trigger a GitHub Action to build and deploy the application to production.
+
 ## Architecture
 
 ### Project Structure
@@ -69,3 +71,13 @@ The application uses:
 - Service worker for PWA capabilities
 
 When working with API clients, note that both Kitsu and AniList have different response structures and require separate model classes in their respective projects.
+
+When changing or adding features, ensure to update the README.md, CLAUDE.md, and AGENTS.md files to keep documentation consistent.
+
+## Code Styles
+- Follow C# naming conventions and existing styles (PascalCase for public members, camelCase for private, private fields starting with `_`)
+- Do not add excessive comments; code should be self-documenting with clear method names and comments to explain complex logic
+- Use XML documentation comments for public APIs and methods
+- Keep methods short and focused on a single responsibility
+- Ensure code is extensible and maintainable, following SOLID principles
+- This is mostly developed on a Windows machine, so ensure compatibility with Windows paths and tools, and use CLRF line endings instead of LF.
